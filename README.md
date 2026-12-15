@@ -19,8 +19,9 @@
 ├── assets/
 │   ├── style.css     全站样式（晴空森屿浅色主题）
 │   └── main.js       全站脚本
-├── tb.png            站点 Logo / 图标（原版森屿生存服，512×512）
+├── tb.png            站点 Logo / 图标（森屿像素字 · 落日浮空岛，512×512）
 ├── logo.png          高清 Logo 原图（1024×1024，可用于发帖 / 宣传）
+├── senyu-logo/       新版 Logo 源文件（SVG + QQ 头像各尺寸 PNG + 预览图）
 └── gongan.png        公安备案图标（沿用原图）
 ```
 

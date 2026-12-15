@@ -1,0 +1,661 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="770" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4D4F92"/>
+      <stop offset="16%" stop-color="#7966A6"/>
+      <stop offset="34%" stop-color="#B77CA8"/>
+      <stop offset="50%" stop-color="#E89398"/>
+      <stop offset="64%" stop-color="#F9A875"/>
+      <stop offset="80%" stop-color="#FFC46F"/>
+      <stop offset="100%" stop-color="#FFE196"/>
+    </linearGradient>
+    <radialGradient id="titleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD9AC" stop-opacity=".62"/>
+      <stop offset="55%" stop-color="#FFC99E" stop-opacity=".26"/>
+      <stop offset="100%" stop-color="#FFC99E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haze" x1="0" y1="620" x2="0" y2="770" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD08A" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#FFD08A" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#FFE3A0" stop-opacity=".58"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF4C4" stop-opacity="1"/>
+      <stop offset="28%" stop-color="#FFD978" stop-opacity=".72"/>
+      <stop offset="62%" stop-color="#FFAE6B" stop-opacity=".30"/>
+      <stop offset="100%" stop-color="#FF9E6E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBE6"/>
+      <stop offset="55%" stop-color="#FFEDAD"/>
+      <stop offset="100%" stop-color="#FFD067"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="770" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9C7EB7"/>
+      <stop offset="22%" stop-color="#6E69A6"/>
+      <stop offset="58%" stop-color="#4A5492"/>
+      <stop offset="86%" stop-color="#313C75"/>
+      <stop offset="100%" stop-color="#222B5B"/>
+    </linearGradient>
+    <radialGradient id="sunReflect" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFC77D" stop-opacity=".42"/>
+      <stop offset="60%" stop-color="#FFA97A" stop-opacity=".14"/>
+      <stop offset="100%" stop-color="#FFA97A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trunkGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8F5537"/>
+      <stop offset="45%" stop-color="#5F3A30"/>
+      <stop offset="100%" stop-color="#39252D"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#52753C"/>
+      <stop offset="100%" stop-color="#34522E"/>
+    </linearGradient>
+    <filter id="blurBig" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blurSoft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="blurTiny" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="blurTitle" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="waterClip">
+      <rect x="0" y="770" width="1024" height="254"/>
+    </clipPath>
+  </defs>
+
+  <!-- ================= 天空 ================= -->
+  <rect x="0" y="0" width="1024" height="780" fill="url(#sky)"/>
+  <ellipse cx="512" cy="480" rx="470" ry="265" fill="url(#titleGlow)"/>
+  <rect x="0" y="620" width="1024" height="150" fill="url(#haze)"/>
+
+  <!-- 像素云 -->
+  <g shape-rendering="crispEdges">
+    <!-- 左上 -->
+    <g fill="#A879AE" opacity=".75">
+      <rect x="98" y="268" width="150" height="18"/>
+      <rect x="118" y="252" width="104" height="18"/>
+      <rect x="142" y="238" width="60" height="16"/>
+    </g>
+    <g fill="#F3B5A8">
+      <rect x="84" y="252" width="166" height="22"/>
+      <rect x="108" y="236" width="116" height="20"/>
+      <rect x="136" y="220" width="68" height="18"/>
+    </g>
+    <g fill="#FFE0C4">
+      <rect x="108" y="236" width="88" height="10"/>
+      <rect x="136" y="220" width="50" height="10"/>
+      <rect x="88" y="252" width="104" height="8"/>
+    </g>
+    <!-- 左下 -->
+    <g fill="#B285B4" opacity=".65">
+      <rect x="44" y="430" width="138" height="14"/>
+      <rect x="66" y="416" width="90" height="16"/>
+    </g>
+    <g fill="#F6C0AC">
+      <rect x="32" y="416" width="148" height="16"/>
+      <rect x="58" y="402" width="98" height="16"/>
+    </g>
+    <g fill="#FFE3C6">
+      <rect x="58" y="402" width="70" height="7"/>
+      <rect x="36" y="416" width="84" height="6"/>
+    </g>
+    <!-- 右侧 -->
+    <g fill="#A879AE" opacity=".7">
+      <rect x="794" y="386" width="176" height="16"/>
+      <rect x="822" y="370" width="122" height="18"/>
+      <rect x="854" y="354" width="70" height="16"/>
+    </g>
+    <g fill="#F2B4A9">
+      <rect x="782" y="370" width="186" height="20"/>
+      <rect x="810" y="354" width="128" height="18"/>
+      <rect x="842" y="338" width="78" height="18"/>
+    </g>
+    <g fill="#FFDFC3">
+      <rect x="810" y="354" width="94" height="9"/>
+      <rect x="842" y="338" width="56" height="9"/>
+      <rect x="786" y="370" width="108" height="7"/>
+    </g>
+    <!-- 近地平线的薄云 -->
+    <g fill="#FFD3B0" opacity=".55" transform="translate(0 166)">
+      <rect x="60" y="560" width="120" height="7"/>
+      <rect x="92" y="550" width="64" height="8"/>
+      <rect x="380" y="520" width="100" height="7"/>
+      <rect x="410" y="511" width="52" height="8"/>
+      <rect x="880" y="548" width="120" height="8"/>
+      <rect x="912" y="538" width="64" height="8"/>
+    </g>
+  </g>
+
+  <!-- ================= 远处方块山影 ================= -->
+  <g transform="translate(0 68)">
+  <g fill="#8D6798" opacity=".9" shape-rendering="crispEdges">
+    <rect x="0" y="660" width="60" height="42"/>
+    <rect x="44" y="646" width="42" height="56"/>
+    <rect x="80" y="668" width="58" height="34"/>
+    <rect x="130" y="680" width="46" height="22"/>
+    <rect x="392" y="670" width="44" height="32"/>
+    <rect x="430" y="656" width="34" height="46"/>
+    <rect x="458" y="678" width="38" height="24"/>
+    <rect x="502" y="684" width="36" height="18"/>
+    <rect x="930" y="664" width="44" height="38"/>
+    <rect x="968" y="648" width="42" height="54"/>
+  </g>
+  <g fill="#6A5288" opacity=".9" shape-rendering="crispEdges">
+    <rect x="0" y="684" width="96" height="18"/>
+    <rect x="86" y="676" width="52" height="26"/>
+    <rect x="396" y="688" width="96" height="14"/>
+    <rect x="956" y="682" width="68" height="20"/>
+  </g>
+  <g fill="#5D4479" shape-rendering="crispEdges">
+    <rect x="22" y="638" width="16" height="16"/><rect x="27" y="654" width="5" height="10"/>
+    <rect x="102" y="652" width="14" height="16"/><rect x="107" y="668" width="4" height="8"/>
+    <rect x="446" y="640" width="14" height="18"/><rect x="451" y="658" width="4" height="10"/>
+    <rect x="980" y="640" width="14" height="18"/><rect x="985" y="658" width="4" height="8"/>
+  </g>
+  </g>
+
+  <!-- ================= 方形落日 ================= -->
+  <g transform="translate(-66 82)">
+    <ellipse cx="268" cy="624" rx="245" ry="205" fill="url(#sunGlow)"/>
+    <rect x="198" y="556" width="140" height="140" fill="#FFE18A" opacity=".34" filter="url(#blurBig)"/>
+    <rect x="216" y="574" width="104" height="104" fill="url(#sunGrad)" shape-rendering="crispEdges"/>
+    <rect x="228" y="586" width="80" height="80" fill="#FFF7D8" opacity=".5" shape-rendering="crispEdges"/>
+  </g>
+
+  <!-- 飞鸟 -->
+  <g fill="none" stroke="#4B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M772 286 q10 -12 20 0 q10 -12 20 0"/>
+    <path d="M812 266 q8 -10 16 0 q8 -10 16 0"/>
+    <path d="M328 720 q8 -10 16 0 q8 -10 16 0"/>
+    <path d="M362 736 q7 -8 14 0 q7 -8 14 0"/>
+  </g>
+
+  <!-- ================= 水面 ================= -->
+  <rect x="0" y="770" width="1024" height="260" fill="url(#waterGrad)"/>
+  <ellipse cx="204" cy="856" rx="220" ry="120" fill="url(#sunReflect)"/>
+  <rect x="0" y="766" width="1024" height="6" fill="#FFDDA0" opacity=".38"/>
+
+  <!-- 水面像素反光 -->
+  <g shape-rendering="crispEdges" clip-path="url(#waterClip)">
+    <!-- 金色落日倒影 -->
+    <g fill="#FFD88A" transform="translate(-66 82)">
+      <rect x="224" y="708" width="88" height="7"/>
+      <rect x="238" y="718" width="62" height="6"/>
+      <rect x="210" y="728" width="116" height="7"/>
+      <rect x="228" y="742" width="82" height="7"/>
+      <rect x="204" y="758" width="128" height="7"/>
+      <rect x="188" y="782" width="150" height="8"/>
+      <rect x="222" y="808" width="92" height="8"/>
+      <rect x="190" y="836" width="158" height="9"/>
+      <rect x="230" y="868" width="78" height="8"/>
+      <rect x="212" y="902" width="112" height="9"/>
+      <rect x="240" y="938" width="58" height="8"/>
+      <rect x="252" y="976" width="34" height="7"/>
+    </g>
+    <g fill="#FFB074" transform="translate(-66 82)">
+      <rect x="250" y="712" width="36" height="5"/>
+      <rect x="262" y="736" width="44" height="5"/>
+      <rect x="236" y="770" width="56" height="6"/>
+      <rect x="270" y="818" width="40" height="6"/>
+      <rect x="246" y="854" width="44" height="7"/>
+      <rect x="276" y="890" width="30" height="6"/>
+      <rect x="260" y="954" width="26" height="6"/>
+    </g>
+    <g fill="#F0898C" opacity=".85" transform="translate(-66 82)">
+      <rect x="214" y="722" width="42" height="4"/>
+      <rect x="288" y="748" width="44" height="5"/>
+      <rect x="196" y="794" width="64" height="5"/>
+      <rect x="300" y="830" width="52" height="5"/>
+      <rect x="206" y="880" width="58" height="5"/>
+      <rect x="292" y="916" width="48" height="6"/>
+      <rect x="224" y="966" width="30" height="5"/>
+    </g>
+    <g fill="#FFF0C9" opacity=".9" transform="translate(-66 82)">
+      <rect x="254" y="704" width="28" height="4"/>
+      <rect x="262" y="754" width="18" height="4"/>
+      <rect x="278" y="796" width="16" height="4"/>
+      <rect x="240" y="846" width="20" height="4"/>
+      <rect x="258" y="930" width="14" height="4"/>
+    </g>
+
+    <!-- 紫粉色水光 -->
+    <g fill="#A789C7" opacity=".55">
+      <rect x="70" y="714" width="90" height="5"/>
+      <rect x="160" y="726" width="60" height="5"/>
+      <rect x="380" y="716" width="72" height="5"/>
+      <rect x="470" y="728" width="88" height="5"/>
+      <rect x="600" y="714" width="64" height="5"/>
+      <rect x="700" y="726" width="96" height="5"/>
+      <rect x="830" y="716" width="74" height="5"/>
+      <rect x="910" y="730" width="62" height="5"/>
+      <rect x="40" y="748" width="120" height="6"/>
+      <rect x="150" y="766" width="74" height="6"/>
+      <rect x="400" y="752" width="108" height="6"/>
+      <rect x="540" y="770" width="84" height="6"/>
+      <rect x="700" y="752" width="124" height="6"/>
+      <rect x="860" y="772" width="88" height="6"/>
+      <rect x="60" y="796" width="136" height="7"/>
+      <rect x="410" y="800" width="120" height="7"/>
+      <rect x="570" y="814" width="94" height="7"/>
+      <rect x="720" y="798" width="132" height="7"/>
+      <rect x="890" y="816" width="90" height="7"/>
+      <rect x="100" y="848" width="150" height="8"/>
+      <rect x="390" y="856" width="110" height="8"/>
+      <rect x="640" y="850" width="90" height="8"/>
+      <rect x="760" y="868" width="140" height="8"/>
+      <rect x="930" y="842" width="70" height="8"/>
+      <rect x="120" y="906" width="160" height="9"/>
+      <rect x="360" y="924" width="140" height="9"/>
+      <rect x="680" y="900" width="120" height="9"/>
+      <rect x="840" y="926" width="130" height="9"/>
+      <rect x="160" y="966" width="150" height="10"/>
+      <rect x="390" y="980" width="120" height="10"/>
+      <rect x="700" y="958" width="150" height="10"/>
+      <rect x="880" y="986" width="110" height="10"/>
+    </g>
+    <g fill="#2F3A76" opacity=".5">
+      <rect x="20" y="740" width="80" height="6"/>
+      <rect x="360" y="742" width="90" height="5"/>
+      <rect x="660" y="740" width="70" height="6"/>
+      <rect x="900" y="756" width="100" height="6"/>
+      <rect x="130" y="818" width="110" height="7"/>
+      <rect x="470" y="834" width="80" height="7"/>
+      <rect x="610" y="782" width="96" height="6"/>
+      <rect x="770" y="836" width="90" height="7"/>
+      <rect x="40" y="880" width="120" height="8"/>
+      <rect x="450" y="892" width="100" height="8"/>
+      <rect x="630" y="930" width="110" height="9"/>
+      <rect x="810" y="884" width="90" height="8"/>
+      <rect x="240" y="992" width="170" height="10"/>
+      <rect x="540" y="1000" width="140" height="10"/>
+      <rect x="770" y="1000" width="130" height="10"/>
+    </g>
+    <g fill="#E38DAE" opacity=".4">
+      <rect x="140" y="732" width="60" height="5"/>
+      <rect x="420" y="772" width="64" height="5"/>
+      <rect x="690" y="776" width="58" height="5"/>
+      <rect x="880" y="790" width="70" height="5"/>
+      <rect x="70" y="858" width="84" height="6"/>
+      <rect x="480" y="876" width="70" height="6"/>
+      <rect x="730" y="912" width="86" height="6"/>
+      <rect x="150" y="942" width="90" height="7"/>
+      <rect x="560" y="952" width="72" height="7"/>
+      <rect x="860" y="956" width="80" height="7"/>
+    </g>
+    <!-- 瀑布在水面的倒影 -->
+    <g fill="#C4ECFF" opacity=".38" transform="translate(51 0)">
+      <rect x="588" y="780" width="34" height="6"/>
+      <rect x="570" y="794" width="70" height="6"/>
+      <rect x="594" y="812" width="40" height="7"/>
+      <rect x="560" y="832" width="82" height="7"/>
+      <rect x="586" y="854" width="46" height="8"/>
+      <rect x="552" y="878" width="98" height="8"/>
+      <rect x="580" y="904" width="54" height="8"/>
+      <rect x="548" y="934" width="110" height="9"/>
+      <rect x="576" y="966" width="64" height="9"/>
+      <rect x="556" y="1000" width="90" height="10"/>
+    </g>
+    <g fill="#2B335F" opacity=".42" transform="translate(10 0)">
+      <rect x="700" y="812" width="120" height="8"/>
+      <rect x="650" y="836" width="180" height="8"/>
+      <rect x="720" y="862" width="140" height="9"/>
+      <rect x="660" y="888" width="190" height="9"/>
+      <rect x="710" y="918" width="150" height="10"/>
+      <rect x="680" y="950" width="130" height="10"/>
+      <rect x="730" y="982" width="110" height="10"/>
+    </g>
+  </g>
+
+  <!-- ================= 浮空岛 ================= -->
+  <g transform="translate(227.96 301.6) scale(0.72)">
+  <!-- 岛体：泥土与岩石 -->
+  <g shape-rendering="crispEdges">
+    <rect x="560" y="634" width="352" height="16" fill="#8B583A"/>
+    <rect x="560" y="634" width="84" height="16" fill="#B87645"/>
+    <rect x="700" y="634" width="40" height="8" fill="#A66B42"/>
+    <rect x="820" y="634" width="92" height="16" fill="#5C3E48"/>
+    <rect x="580" y="650" width="316" height="14" fill="#6F4A40"/>
+    <rect x="580" y="650" width="60" height="14" fill="#97613F"/>
+    <rect x="800" y="650" width="96" height="14" fill="#51394A"/>
+    <rect x="600" y="664" width="276" height="12" fill="#675873"/>
+    <rect x="600" y="664" width="50" height="12" fill="#85707F"/>
+    <rect x="790" y="664" width="86" height="12" fill="#4B4263"/>
+    <rect x="624" y="676" width="224" height="10" fill="#554A67"/>
+    <rect x="624" y="676" width="44" height="10" fill="#715F79"/>
+    <rect x="650" y="686" width="168" height="10" fill="#463C5D"/>
+    <rect x="638" y="696" width="44" height="12" fill="#3F3658"/>
+    <rect x="714" y="696" width="30" height="16" fill="#3A3154"/>
+    <rect x="772" y="696" width="36" height="10" fill="#3F3658"/>
+    <rect x="826" y="690" width="22" height="14" fill="#43395C"/>
+    <rect x="688" y="700" width="14" height="8" fill="#393154"/>
+    <rect x="806" y="702" width="12" height="8" fill="#393154"/>
+    <!-- 方块纹理 -->
+    <rect x="612" y="638" width="16" height="8" fill="#D08E55"/>
+    <rect x="682" y="642" width="20" height="8" fill="#A26948"/>
+    <rect x="744" y="638" width="14" height="8" fill="#6B4644"/>
+    <rect x="720" y="654" width="18" height="8" fill="#8E5C46"/>
+    <rect x="776" y="656" width="14" height="8" fill="#5B4048"/>
+    <rect x="662" y="668" width="16" height="8" fill="#826F80"/>
+    <rect x="748" y="668" width="20" height="8" fill="#7B6B84"/>
+    <rect x="812" y="680" width="14" height="8" fill="#6A5C7B"/>
+    <rect x="676" y="680" width="12" height="8" fill="#6E5E7A"/>
+    <rect x="706" y="688" width="14" height="6" fill="#5F5270"/>
+    <!-- 垂藤 -->
+    <rect x="566" y="634" width="6" height="24" fill="#3F6D4A"/>
+    <rect x="574" y="634" width="4" height="14" fill="#5B8A55"/>
+    <rect x="700" y="634" width="5" height="20" fill="#3F6D4A"/>
+    <rect x="888" y="634" width="6" height="22" fill="#355F47"/>
+    <rect x="880" y="650" width="5" height="14" fill="#4E7C50"/>
+    <rect x="892" y="620" width="4" height="20" fill="#2E5742"/>
+    <rect x="560" y="654" width="8" height="6" fill="#4E7C50"/>
+    <rect x="694" y="648" width="10" height="6" fill="#588352"/>
+  </g>
+
+  <!-- 草地平台 -->
+  <g shape-rendering="crispEdges">
+    <rect x="592" y="596" width="54" height="8" fill="#B5B64C"/>
+    <rect x="806" y="596" width="60" height="8" fill="#7D9B45"/>
+    <rect x="560" y="604" width="354" height="18" fill="#8BA543"/>
+    <rect x="560" y="604" width="96" height="18" fill="#C4BA52"/>
+    <rect x="628" y="604" width="28" height="8" fill="#D8C868"/>
+    <rect x="842" y="604" width="72" height="18" fill="#5A8245"/>
+    <rect x="552" y="620" width="368" height="14" fill="#6E923F"/>
+    <rect x="552" y="620" width="70" height="14" fill="#B0B24B"/>
+    <rect x="650" y="620" width="40" height="14" fill="#7FA044"/>
+    <rect x="770" y="620" width="150" height="14" fill="#4B7040"/>
+    <rect x="700" y="620" width="62" height="14" fill="#62883F"/>
+  </g>
+
+  <!-- 主瀑布 -->
+  <g shape-rendering="crispEdges">
+    <rect x="578" y="612" width="36" height="150" fill="#3B79B5"/>
+    <rect x="582" y="612" width="27" height="158" fill="#62AFE0"/>
+    <rect x="588" y="612" width="10" height="172" fill="#CFF1FF"/>
+    <rect x="598" y="634" width="6" height="120" fill="#9BDCF7"/>
+    <rect x="578" y="640" width="6" height="22" fill="#8BD2F0"/>
+    <rect x="606" y="660" width="7" height="26" fill="#8BD2F0"/>
+    <rect x="580" y="684" width="5" height="18" fill="#A6E2F8"/>
+    <rect x="600" y="700" width="8" height="18" fill="#7BC7EC"/>
+    <rect x="574" y="610" width="44" height="7" fill="#E8FAFF"/>
+    <rect x="584" y="618" width="22" height="5" fill="#FFFFFF" opacity=".7"/>
+    <rect x="590" y="650" width="4" height="20" fill="#FFFFFF" opacity=".65"/>
+    <rect x="592" y="690" width="4" height="26" fill="#FFFFFF" opacity=".6"/>
+    <rect x="586" y="728" width="4" height="20" fill="#FFFFFF" opacity=".55"/>
+    <rect x="596" y="744" width="5" height="18" fill="#FFFFFF" opacity=".6"/>
+  </g>
+
+  <!-- 右侧细瀑布 -->
+  <g shape-rendering="crispEdges">
+    <rect x="840" y="626" width="18" height="128" fill="#3F7EB9"/>
+    <rect x="843" y="626" width="12" height="136" fill="#6FBBE6"/>
+    <rect x="847" y="626" width="4" height="142" fill="#D9F5FF"/>
+    <rect x="838" y="624" width="22" height="5" fill="#E9FAFF"/>
+    <rect x="844" y="660" width="3" height="24" fill="#FFFFFF" opacity=".55"/>
+    <rect x="845" y="704" width="3" height="22" fill="#FFFFFF" opacity=".5"/>
+  </g>
+
+  <!-- 左侧小树 -->
+  <g shape-rendering="crispEdges">
+    <rect x="626" y="566" width="8" height="40" fill="#4D2F2C"/>
+    <rect x="626" y="566" width="3" height="40" fill="#7A4835"/>
+    <rect x="632" y="552" width="16" height="10" fill="#2E5543"/>
+    <rect x="604" y="544" width="44" height="24" fill="#3B6546"/>
+    <rect x="612" y="534" width="32" height="12" fill="#5D8242"/>
+    <rect x="638" y="550" width="16" height="16" fill="#3B6546"/>
+    <rect x="600" y="532" width="36" height="16" fill="#7D9A45"/>
+    <rect x="610" y="522" width="26" height="12" fill="#91A84A"/>
+    <rect x="606" y="524" width="16" height="8" fill="#D3B956"/>
+    <rect x="600" y="532" width="10" height="6" fill="#C9B653"/>
+  </g>
+
+  <!-- 木屋 -->
+  <g shape-rendering="crispEdges">
+    <rect x="708" y="580" width="36" height="30" fill="#583A35"/>
+    <rect x="664" y="580" width="46" height="30" fill="#8A5A3E"/>
+    <rect x="664" y="580" width="10" height="30" fill="#A9714A"/>
+    <rect x="664" y="590" width="46" height="3" fill="#6E4738" opacity=".7"/>
+    <rect x="664" y="600" width="46" height="3" fill="#6E4738" opacity=".7"/>
+    <rect x="704" y="580" width="3" height="30" fill="#694238"/>
+    <rect x="656" y="608" width="90" height="6" fill="#5B4438"/>
+    <!-- 门 -->
+    <rect x="710" y="590" width="16" height="3" fill="#6B4236"/>
+    <rect x="712" y="593" width="12" height="19" fill="#38282E"/>
+    <rect x="721" y="602" width="2" height="2" fill="#FFD56A"/>
+    <!-- 窗 -->
+    <rect x="668" y="582" width="28" height="28" fill="#FFCB5C" opacity=".35" filter="url(#blurSoft)"/>
+    <rect x="673" y="587" width="20" height="20" fill="#5A382F"/>
+    <rect x="676" y="590" width="14" height="14" fill="#FFD66E"/>
+    <rect x="682" y="590" width="2" height="14" fill="#6B4236"/>
+    <rect x="676" y="596" width="14" height="2" fill="#6B4236"/>
+    <rect x="678" y="592" width="3" height="3" fill="#FFF3C2"/>
+    <!-- 屋顶 -->
+    <polygon points="646,584 676,540 700,538 674,588" fill="#C96B3C"/>
+    <polygon points="700,538 724,540 758,582 728,588" fill="#7D4035"/>
+    <rect x="676" y="534" width="50" height="8" fill="#E58E4F"/>
+    <rect x="684" y="534" width="28" height="4" fill="#F6B06A"/>
+    <rect x="642" y="582" width="40" height="8" fill="#A65233"/>
+    <rect x="724" y="582" width="38" height="8" fill="#633431"/>
+    <rect x="670" y="556" width="14" height="6" fill="#E38A4B"/>
+    <rect x="682" y="546" width="12" height="5" fill="#F2A35D"/>
+    <rect x="734" y="562" width="12" height="6" fill="#96503B"/>
+    <rect x="714" y="548" width="10" height="5" fill="#93513D"/>
+    <!-- 烟囱与炊烟 -->
+    <rect x="722" y="536" width="10" height="26" fill="#5F4448"/>
+    <rect x="720" y="534" width="14" height="5" fill="#7D5C5A"/>
+    <rect x="728" y="522" width="8" height="8" fill="#FFD7B5" opacity=".35"/>
+    <rect x="735" y="510" width="10" height="8" fill="#FFD7B5" opacity=".25"/>
+    <rect x="733" y="497" width="8" height="8" fill="#FFD7B5" opacity=".17"/>
+  </g>
+
+  <!-- 大树 -->
+  <g shape-rendering="crispEdges">
+    <rect x="784" y="604" width="14" height="8" fill="#5A352D"/>
+    <rect x="816" y="604" width="16" height="8" fill="#4B2E2C"/>
+    <rect x="794" y="508" width="24" height="102" fill="url(#trunkGrad)"/>
+    <rect x="794" y="508" width="7" height="102" fill="#B06C40"/>
+    <rect x="811" y="508" width="7" height="102" fill="#3F2930"/>
+    <rect x="802" y="540" width="8" height="14" fill="#6A3D2F"/>
+    <rect x="800" y="572" width="10" height="10" fill="#7B4833"/>
+    <rect x="813" y="558" width="5" height="12" fill="#4A2F2F"/>
+    <!-- 树冠暗部 -->
+    <g fill="#2D5944">
+      <rect x="724" y="482" width="42" height="26"/>
+      <rect x="744" y="462" width="64" height="58"/>
+      <rect x="786" y="450" width="62" height="74"/>
+      <rect x="834" y="472" width="48" height="38"/>
+      <rect x="744" y="520" width="116" height="18"/>
+      <rect x="850" y="504" width="28" height="20"/>
+    </g>
+    <!-- 树冠中间色 -->
+    <g fill="#4C7A3F">
+      <rect x="716" y="470" width="28" height="22"/>
+      <rect x="738" y="452" width="40" height="18"/>
+      <rect x="766" y="442" width="46" height="22"/>
+      <rect x="804" y="452" width="36" height="18"/>
+      <rect x="840" y="468" width="40" height="24"/>
+      <rect x="718" y="492" width="24" height="16"/>
+      <rect x="860" y="498" width="24" height="16"/>
+    </g>
+    <!-- 暖色受光面 -->
+    <g fill="#CBB653">
+      <rect x="744" y="452" width="22" height="10"/>
+      <rect x="770" y="440" width="32" height="10"/>
+      <rect x="800" y="446" width="14" height="8"/>
+      <rect x="722" y="468" width="16" height="8"/>
+      <rect x="756" y="468" width="18" height="8"/>
+      <rect x="726" y="482" width="12" height="8"/>
+    </g>
+    <g fill="#8FA84A">
+      <rect x="764" y="460" width="22" height="12"/>
+      <rect x="806" y="462" width="18" height="10"/>
+      <rect x="838" y="480" width="16" height="10"/>
+      <rect x="778" y="478" width="18" height="10"/>
+    </g>
+    <g fill="#21453C">
+      <rect x="842" y="510" width="32" height="12"/>
+      <rect x="806" y="524" width="32" height="10"/>
+      <rect x="864" y="496" width="18" height="12"/>
+      <rect x="762" y="526" width="40" height="10"/>
+    </g>
+    <rect x="790" y="470" width="6" height="6" fill="#A9C457"/>
+    <rect x="826" y="486" width="6" height="6" fill="#9FBC50"/>
+    <rect x="808" y="500" width="6" height="6" fill="#3B6A4B"/>
+    <rect x="754" y="498" width="6" height="6" fill="#3B6A4B"/>
+    <rect x="850" y="474" width="6" height="6" fill="#D5C35A"/>
+  </g>
+
+  <!-- 栅栏 -->
+  <g shape-rendering="crispEdges">
+    <rect x="756" y="602" width="5" height="18" fill="#5E3B31"/>
+    <rect x="771" y="602" width="5" height="18" fill="#5E3B31"/>
+    <rect x="786" y="602" width="5" height="18" fill="#5E3B31"/>
+    <rect x="756" y="606" width="35" height="3" fill="#7A4C38"/>
+    <rect x="756" y="612" width="35" height="3" fill="#6B4234"/>
+    <rect x="756" y="602" width="2" height="18" fill="#8A5B3F"/>
+    <rect x="771" y="602" width="2" height="18" fill="#8A5B3F"/>
+    <rect x="786" y="602" width="2" height="18" fill="#8A5B3F"/>
+  </g>
+
+  <!-- 风车 -->
+  <g>
+    <rect x="878" y="584" width="22" height="26" fill="#7C5A4E"/>
+    <rect x="878" y="584" width="6" height="26" fill="#A37A5F"/>
+    <polygon points="872,586 889,570 906,586" fill="#B85E38"/>
+    <rect x="886" y="598" width="6" height="12" fill="#3B2A2D"/>
+    <g transform="translate(889 580) rotate(45)">
+      <rect x="-25" y="-3" width="50" height="6" fill="#F4DDB2"/>
+      <rect x="-25" y="-3" width="50" height="2" fill="#C68A54"/>
+      <rect x="-16" y="-3" width="2" height="6" fill="#B8794A"/>
+      <rect x="6" y="-3" width="2" height="6" fill="#B8794A"/>
+    </g>
+    <g transform="translate(889 580) rotate(-45)">
+      <rect x="-25" y="-3" width="50" height="6" fill="#F4DDB2"/>
+      <rect x="-25" y="-3" width="50" height="2" fill="#C68A54"/>
+      <rect x="-16" y="-3" width="2" height="6" fill="#B8794A"/>
+      <rect x="6" y="-3" width="2" height="6" fill="#B8794A"/>
+    </g>
+    <rect x="885" y="576" width="8" height="8" fill="#5D3B31"/>
+    <rect x="887" y="578" width="4" height="4" fill="#E9B96C"/>
+  </g>
+
+  <!-- 漂浮的方块 -->
+  <g shape-rendering="crispEdges" transform="translate(14 0)">
+    <!-- 左下 -->
+    <rect x="528" y="664" width="28" height="22" fill="#5E4658"/>
+    <rect x="528" y="664" width="8" height="22" fill="#7A5A66"/>
+    <rect x="524" y="656" width="34" height="10" fill="#81A046"/>
+    <rect x="524" y="656" width="12" height="5" fill="#C1B957"/>
+    <rect x="544" y="700" width="12" height="12" fill="#4B3B57"/>
+    <rect x="544" y="700" width="12" height="4" fill="#7C9347"/>
+    <!-- 右上 -->
+    <rect x="916" y="590" width="26" height="8" fill="#6E9246"/>
+    <rect x="914" y="590" width="10" height="4" fill="#C1B957"/>
+    <rect x="916" y="598" width="24" height="18" fill="#58405A"/>
+    <rect x="916" y="598" width="7" height="18" fill="#77596A"/>
+    <rect x="904" y="612" width="14" height="12" fill="#4A3A56"/>
+    <rect x="904" y="612" width="14" height="4" fill="#708B46"/>
+    <!-- 右下 -->
+    <rect x="880" y="716" width="18" height="6" fill="#6E9246"/>
+    <rect x="880" y="722" width="16" height="12" fill="#4E3E5A"/>
+  </g>
+
+  <!-- 灯笼与萤火 -->
+  <g>
+    <circle cx="755" cy="596" r="13" fill="#FFC85C" opacity=".5" filter="url(#blurSoft)"/>
+    <rect x="752" y="594" width="6" height="8" fill="#FFE59A"/>
+    <rect x="751" y="592" width="8" height="3" fill="#5C392F"/>
+    <circle cx="868" cy="602" r="12" fill="#FFC85C" opacity=".45" filter="url(#blurSoft)"/>
+    <rect x="865" y="600" width="6" height="8" fill="#FFE59A"/>
+    <rect x="864" y="598" width="8" height="3" fill="#5C392F"/>
+    <circle cx="664" cy="612" r="11" fill="#FFC85C" opacity=".42" filter="url(#blurSoft)"/>
+    <rect x="661" y="610" width="6" height="8" fill="#FFE59A"/>
+    <rect x="660" y="608" width="8" height="3" fill="#5C392F"/>
+    <circle cx="786" cy="532" r="10" fill="#FFC85C" opacity=".45" filter="url(#blurSoft)"/>
+    <rect x="784" y="530" width="5" height="7" fill="#FFE59A"/>
+    <g fill="#FFE6A0" opacity=".8">
+      <circle cx="424" cy="598" r="2.5"/>
+      <circle cx="500" cy="560" r="2"/>
+      <circle cx="916" cy="530" r="2.5"/>
+      <circle cx="382" cy="660" r="2"/>
+      <circle cx="470" cy="622" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- 瀑布水雾 -->
+  <g>
+    <ellipse cx="594" cy="786" rx="42" ry="12" fill="#D4F2FF" opacity=".4" filter="url(#blurTiny)"/>
+    <ellipse cx="850" cy="768" rx="24" ry="8" fill="#D4F2FF" opacity=".35" filter="url(#blurTiny)"/>
+    <g fill="#E6F9FF" opacity=".85" shape-rendering="crispEdges">
+      <rect x="566" y="778" width="62" height="8"/>
+      <rect x="574" y="786" width="44" height="6"/>
+      <rect x="556" y="770" width="12" height="6"/>
+      <rect x="622" y="770" width="8" height="6"/>
+      <rect x="832" y="760" width="34" height="8"/>
+      <rect x="840" y="768" width="20" height="5"/>
+    </g>
+  </g>
+
+  </g>
+
+  <!-- ================= 标题：像素「森屿」 ================= -->
+  <g transform="translate(0 236)">
+    <!-- 阴影 -->
+    <g fill="#2E1F3D" opacity=".32" filter="url(#blurTitle)">
+      <path d="M8 0h2v1h-2zM8 1h2v1h-2zM4 2h10v1h-10zM4 3h10v1h-10zM6 4h6v1h-6zM5 5h2v1h-2zM8 5h2v1h-2zM11 5h2v1h-2zM4 6h2v1h-2zM8 6h2v1h-2zM12 6h2v1h-2zM8 7h2v1h-2zM3 8h2v1h-2zM13 8h2v1h-2zM3 9h2v1h-2zM13 9h2v1h-2zM0 10h8v1h-8zM10 10h8v1h-8zM0 11h8v1h-8zM10 11h8v1h-8zM1 12h6v1h-6zM11 12h6v1h-6zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h2v1h-2zM13 13h2v1h-2zM16 13h2v1h-2zM3 14h2v1h-2zM13 14h2v1h-2zM3 15h2v1h-2zM13 15h2v1h-2zM3 16h2v1h-2zM13 16h2v1h-2zM3 17h2v1h-2zM13 17h2v1h-2z" transform="translate(222 112) scale(15)"/>
+      <path d="M3 0h2v1h-2zM9 0h2v1h-2zM3 1h2v1h-2zM9 1h2v1h-2zM3 2h2v1h-2zM9 2h10v1h-10zM3 3h2v1h-2zM9 3h10v1h-10zM3 4h2v1h-2zM9 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h2v1h-2zM0 6h2v1h-2zM3 6h2v1h-2zM6 6h2v1h-2zM9 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM6 7h2v1h-2zM9 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM6 8h2v1h-2zM9 8h11v1h-11zM0 9h2v1h-2zM3 9h2v1h-2zM6 9h2v1h-2zM9 9h11v1h-11zM0 10h2v1h-2zM3 10h2v1h-2zM6 10h2v1h-2zM16 10h2v1h-2zM0 11h2v1h-2zM3 11h2v1h-2zM6 11h2v1h-2zM16 11h2v1h-2zM0 12h2v1h-2zM3 12h2v1h-2zM6 12h2v1h-2zM10 12h5v1h-5zM16 12h2v1h-2zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h5v1h-5zM16 13h2v1h-2zM0 14h2v1h-2zM3 14h2v1h-2zM6 14h2v1h-2zM16 14h2v1h-2zM0 15h8v1h-8zM16 15h2v1h-2zM0 16h8v1h-8zM11 16h7v1h-7zM0 17h8v1h-8zM11 17h7v1h-7z" transform="translate(516 112) scale(15)"/>
+    </g>
+    <!-- 立体厚度 -->
+    <g fill="#1F3826">
+      <path transform="translate(220 108) scale(15)" d="M8 0h2v1h-2zM8 1h2v1h-2zM4 2h10v1h-10zM4 3h10v1h-10zM6 4h6v1h-6zM5 5h2v1h-2zM8 5h2v1h-2zM11 5h2v1h-2zM4 6h2v1h-2zM8 6h2v1h-2zM12 6h2v1h-2zM8 7h2v1h-2zM3 8h2v1h-2zM13 8h2v1h-2zM3 9h2v1h-2zM13 9h2v1h-2zM0 10h8v1h-8zM10 10h8v1h-8zM0 11h8v1h-8zM10 11h8v1h-8zM1 12h6v1h-6zM11 12h6v1h-6zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h2v1h-2zM13 13h2v1h-2zM16 13h2v1h-2zM3 14h2v1h-2zM13 14h2v1h-2zM3 15h2v1h-2zM13 15h2v1h-2zM3 16h2v1h-2zM13 16h2v1h-2zM3 17h2v1h-2zM13 17h2v1h-2z"/>
+      <path transform="translate(514 108) scale(15)" d="M3 0h2v1h-2zM9 0h2v1h-2zM3 1h2v1h-2zM9 1h2v1h-2zM3 2h2v1h-2zM9 2h10v1h-10zM3 3h2v1h-2zM9 3h10v1h-10zM3 4h2v1h-2zM9 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h2v1h-2zM0 6h2v1h-2zM3 6h2v1h-2zM6 6h2v1h-2zM9 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM6 7h2v1h-2zM9 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM6 8h2v1h-2zM9 8h11v1h-11zM0 9h2v1h-2zM3 9h2v1h-2zM6 9h2v1h-2zM9 9h11v1h-11zM0 10h2v1h-2zM3 10h2v1h-2zM6 10h2v1h-2zM16 10h2v1h-2zM0 11h2v1h-2zM3 11h2v1h-2zM6 11h2v1h-2zM16 11h2v1h-2zM0 12h2v1h-2zM3 12h2v1h-2zM6 12h2v1h-2zM10 12h5v1h-5zM16 12h2v1h-2zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h5v1h-5zM16 13h2v1h-2zM0 14h2v1h-2zM3 14h2v1h-2zM6 14h2v1h-2zM16 14h2v1h-2zM0 15h8v1h-8zM16 15h2v1h-2zM0 16h8v1h-8zM11 16h7v1h-7zM0 17h8v1h-8zM11 17h7v1h-7z"/>
+    </g>
+    <!-- 正面 -->
+    <g fill="url(#titleGrad)">
+      <path transform="translate(215 102) scale(15)" d="M8 0h2v1h-2zM8 1h2v1h-2zM4 2h10v1h-10zM4 3h10v1h-10zM6 4h6v1h-6zM5 5h2v1h-2zM8 5h2v1h-2zM11 5h2v1h-2zM4 6h2v1h-2zM8 6h2v1h-2zM12 6h2v1h-2zM8 7h2v1h-2zM3 8h2v1h-2zM13 8h2v1h-2zM3 9h2v1h-2zM13 9h2v1h-2zM0 10h8v1h-8zM10 10h8v1h-8zM0 11h8v1h-8zM10 11h8v1h-8zM1 12h6v1h-6zM11 12h6v1h-6zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h2v1h-2zM13 13h2v1h-2zM16 13h2v1h-2zM3 14h2v1h-2zM13 14h2v1h-2zM3 15h2v1h-2zM13 15h2v1h-2zM3 16h2v1h-2zM13 16h2v1h-2zM3 17h2v1h-2zM13 17h2v1h-2z"/>
+      <path transform="translate(509 102) scale(15)" d="M3 0h2v1h-2zM9 0h2v1h-2zM3 1h2v1h-2zM9 1h2v1h-2zM3 2h2v1h-2zM9 2h10v1h-10zM3 3h2v1h-2zM9 3h10v1h-10zM3 4h2v1h-2zM9 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM6 5h2v1h-2zM9 5h2v1h-2zM0 6h2v1h-2zM3 6h2v1h-2zM6 6h2v1h-2zM9 6h2v1h-2zM0 7h2v1h-2zM3 7h2v1h-2zM6 7h2v1h-2zM9 7h2v1h-2zM0 8h2v1h-2zM3 8h2v1h-2zM6 8h2v1h-2zM9 8h11v1h-11zM0 9h2v1h-2zM3 9h2v1h-2zM6 9h2v1h-2zM9 9h11v1h-11zM0 10h2v1h-2zM3 10h2v1h-2zM6 10h2v1h-2zM16 10h2v1h-2zM0 11h2v1h-2zM3 11h2v1h-2zM6 11h2v1h-2zM16 11h2v1h-2zM0 12h2v1h-2zM3 12h2v1h-2zM6 12h2v1h-2zM10 12h5v1h-5zM16 12h2v1h-2zM0 13h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM10 13h5v1h-5zM16 13h2v1h-2zM0 14h2v1h-2zM3 14h2v1h-2zM6 14h2v1h-2zM16 14h2v1h-2zM0 15h8v1h-8zM16 15h2v1h-2zM0 16h8v1h-8zM11 16h7v1h-7zM0 17h8v1h-8zM11 17h7v1h-7z"/>
+    </g>
+    <!-- 顶部受光块 -->
+    <g fill="#6F9248" opacity=".55" shape-rendering="crispEdges">
+      <rect x="335" y="102" width="30" height="30"/>
+      <rect x="644" y="102" width="30" height="30"/>
+    </g>
+
+    <!-- 像素叶片 -->
+    <g transform="translate(800 158) rotate(-24)">
+      <g shape-rendering="crispEdges">
+        <rect x="15" y="0" width="6" height="6" fill="#D6E46C"/>
+        <rect x="9" y="6" width="18" height="6" fill="#C5DA5C"/>
+        <rect x="3" y="12" width="24" height="6" fill="#A9C84F"/>
+        <rect x="0" y="18" width="27" height="6" fill="#7FA843"/>
+        <rect x="6" y="24" width="21" height="6" fill="#628F3E"/>
+        <rect x="12" y="30" width="12" height="6" fill="#4F7A3A"/>
+        <rect x="15" y="36" width="6" height="6" fill="#3F6636"/>
+        <rect x="12" y="42" width="6" height="10" fill="#3F6636"/>
+        <rect x="12" y="36" width="3" height="12" fill="#5A8040"/>
+      </g>
+    </g>
+    <g fill="#C9DD5E" shape-rendering="crispEdges">
+      <rect x="837" y="146" width="7" height="7"/>
+      <rect x="785" y="149" width="5" height="5" opacity=".8"/>
+      <rect x="850" y="170" width="4" height="4" opacity=".7"/>
+    </g>
+  </g>
+
+  <!-- ================= 分隔线与副标题 ================= -->
+  <g transform="translate(0 236)">
+    <rect x="238" y="402" width="218" height="3" fill="#3B3A2E" opacity=".55"/>
+    <rect x="568" y="402" width="218" height="3" fill="#3B3A2E" opacity=".55"/>
+    <g fill="#3F6036" shape-rendering="crispEdges">
+      <rect x="509" y="394" width="6" height="4"/>
+      <rect x="505" y="398" width="14" height="4"/>
+      <rect x="507" y="402" width="10" height="4"/>
+      <rect x="510" y="406" width="4" height="4"/>
+    </g>
+    <text x="514" y="448" text-anchor="middle" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="33" font-weight="700" letter-spacing="3" fill="#3A3024" stroke="#FFE6C2" stroke-width="4" stroke-opacity=".32" stroke-linejoin="round" paint-order="stroke">SENYU · 原版生存公益服</text>
+  </g>
+</svg>
