@@ -5,8 +5,7 @@
 
 const CONFIG = {
   SERVER_NAME: "森屿小破服",
-  SERVER_IP: "play.senyumc.top:33347",           // Java 版进服地址（一键复制的默认地址）
-  SERVER_IP_BEDROCK: "senyumc.top:33349",   // 基岩版进服地址（端口与 Java 不同）
+  SERVER_IP: "play.senyumc.top:33347",           // Java 版进服地址（唯一进服地址）
   MAP_VIEW_URL: "https://map.senyumc.top",
   QQ_GROUP: "993653958",
   QQ_GROUP_URL: "https://qm.qq.com/q/R6Dm45ZpsK",
@@ -24,7 +23,7 @@ function toast(msg) {
     t.style.cssText =
       "position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(16px);" +
       "z-index:200;padding:10px 22px;border-radius:999px;font-size:14px;font-weight:600;" +
-      "background:rgba(13,21,16,.94);border:1px solid rgba(110,231,160,.4);color:#6ee7a0;" +
+      "background:rgba(7,12,26,.94);border:1px solid rgba(103,232,249,.4);color:#67e8f9;" +
       "backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.4);opacity:0;" +
       "transition:all .3s ease;pointer-events:none;";
     document.body.appendChild(t);
@@ -88,16 +87,22 @@ function initToTop() {
   window.addEventListener("scroll", () => btn.classList.toggle("show", window.scrollY > 500), { passive: true });
 }
 
-/* ---------- 萤火粒子 ---------- */
+/* ---------- 星尘粒子 ---------- */
 function initFireflies() {
   const box = $(".fireflies");
   if (!box || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const n = window.innerWidth < 700 ? 9 : 16;
+  const n = window.innerWidth < 700 ? 9 : 18;
+  const palette = [
+    "radial-gradient(circle, rgba(103, 232, 249, .95), rgba(103, 232, 249, 0) 70%)",
+    "radial-gradient(circle, rgba(167, 139, 250, .92), rgba(167, 139, 250, 0) 70%)",
+    "radial-gradient(circle, rgba(255, 255, 255, .9), rgba(255, 255, 255, 0) 70%)",
+  ];
   for (let i = 0; i < n; i++) {
     const s = document.createElement("span");
     const dur = 9 + Math.random() * 14;
     s.style.left = Math.random() * 100 + "%";
     s.style.bottom = -(5 + Math.random() * 15) + "%";
+    s.style.background = palette[i % palette.length];
     s.style.setProperty("--dx", (Math.random() * 120 - 60).toFixed(0) + "px");
     s.style.setProperty("--peak", (0.25 + Math.random() * 0.5).toFixed(2));
     s.style.animationDuration = dur + "s";
@@ -106,6 +111,20 @@ function initFireflies() {
     s.style.transform = `scale(${sc})`;
     box.appendChild(s);
   }
+}
+
+/* ---------- 顶部滚动进度条 ---------- */
+function initScrollProgress() {
+  const bar = document.createElement("div");
+  bar.id = "scrollProgress";
+  document.body.appendChild(bar);
+  const update = () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + "%";
+  };
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
 }
 
 /* ---------- 进场动画 ---------- */
@@ -119,27 +138,14 @@ function initReveal() {
 
 /* ---------- 复制 IP / 加群按钮 ---------- */
 function initActions() {
-  /* Java / 基岩地址分开复制：
-     - 带 data-copy-ver="je"/"be" 的按钮严格复制对应版本地址；
-     - 其余「复制地址」按钮复制“上次选择的版本”（记在浏览器 localStorage），
-       首次默认 Java，提示文案会写清复制的是哪个版本。 */
-  const readVer = () => {
-    const v = localStorage.getItem("senyu_copy_ver");
-    return v === "be" ? "be" : "je";
-  };
-  const addrOf = (ver) => (ver === "be" ? CONFIG.SERVER_IP_BEDROCK : CONFIG.SERVER_IP);
-  const labelOf = (ver) => (ver === "be" ? "基岩版地址" : "Java 版地址");
+  /* 全站只提供 Java 版地址，所有「复制地址」按钮统一复制 CONFIG.SERVER_IP */
   $$("[data-copy-ip]").forEach((btn) => {
     btn.addEventListener("click", async () => {
-      const ver = (btn.dataset.copyVer === "be" || btn.dataset.copyVer === "je") ? btn.dataset.copyVer : readVer();
-      const text = addrOf(ver);
-      const ok = await copyText(text, `✅ ${labelOf(ver)}已复制：${text}`);
-      if (ok) {
-        try { localStorage.setItem("senyu_copy_ver", ver); } catch (e) { /* 隐私模式忽略 */ }
-        if (btn.classList.contains("ip-chip")) {
-          btn.classList.add("copied");
-          setTimeout(() => btn.classList.remove("copied"), 1800);
-        }
+      const text = CONFIG.SERVER_IP;
+      const ok = await copyText(text, `✅ Java 版地址已复制：${text}`);
+      if (ok && btn.classList.contains("ip-chip")) {
+        btn.classList.add("copied");
+        setTimeout(() => btn.classList.remove("copied"), 1800);
       }
     });
   });
@@ -249,6 +255,7 @@ if (window.matchMedia && window.matchMedia("(max-width: 920px)").matches) {
 
 /* ---------- 启动 ---------- */
 document.addEventListener("DOMContentLoaded", () => {
+  initScrollProgress();
   initNav();
   initFireflies();
   initReveal();
