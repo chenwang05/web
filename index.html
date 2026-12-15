@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Minecraft 森屿</title>
-<meta name="description" content="森屿（senyumc.top）是一个 Java 版社区原版生存 Minecraft 服务器，无需正版账号，领地保护、技能系统、官方商店与拍卖行、团队系统、小游戏（幸运之柱 / 方块躲猫猫）、主城赌场、螺旋跑酷、每日签到、每日任务、全服空投、Boss 战与称号系统等轻量插件拓展。">
+<meta name="description" content="森屿（senyumc.top）是一个 Java 版社区原版生存 Minecraft 服务器，无需正版账号，拥有双主世界、双地狱、双末地永久线 / 资源线世界结构，领地保护、技能系统、官方商店与拍卖行、团队系统、小游戏（幸运之柱 / 方块躲猫猫）、主城赌场、螺旋跑酷、每日签到、每日任务、全服空投、Boss 战与称号系统等轻量插件拓展。">
 <link rel="icon" href="tb.png" type="image/png">
 <link rel="stylesheet" href="./assets/style.css">
 </head>
@@ -94,7 +94,7 @@
       </div>
       <div class="about-stats reveal">
         <div class="card stat"><span class="num green">原版</span><span class="lab">Java 版社区生存 · 轻量插件不魔改</span></div>
-        <div class="card stat"><span class="num sky">8+</span><span class="lab">世界分区 · 大厅 / 家园 / 资源 / 竞技场 / 小游戏</span></div>
+        <div class="card stat"><span class="num sky">双线</span><span class="lab">永久线 / 资源线 · 双主世界 / 双地狱 / 双末地</span></div>
         <div class="card stat"><span class="num gold">11 项</span><span class="lab">成长技能线 · 满级 100</span></div>
         <div class="card stat"><span class="num violet">0 门槛</span><span class="lab">无需正版 · 离线注册即玩</span></div>
       </div>
@@ -301,10 +301,43 @@
 <section class="block" id="worlds">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="kicker">WORLDS · 世界一览</div>
-      <h2 class="section-title">岛上的几片大陆</h2>
-      <p class="section-sub">主菜单 <span class="cmd">/cd</span> 一键传送。家园世界还有实时网页地图，盖楼的时候让朋友在浏览器里云监工。</p>
+      <div class="kicker">WORLDS · 世界结构</div>
+      <h2 class="section-title">双主世界 · 双地狱 · 双末地</h2>
+      <p class="section-sub">永久线负责「家」，资源线负责「矿」。不用记世界名，看你站在哪个主世界：<b>家园世界的门通往永久线，资源世界的门通往资源线</b>。</p>
     </div>
+
+    <div class="portal-guide reveal">
+      <div class="portal-line perm">
+        <div class="pl-head"><span class="pl-badge">永久线</span><span class="pl-sub">永久存档 · 不重置 · 固定范围</span></div>
+        <div class="pl-flow">
+          <div class="pl-node"><b>🏡 家园世界</b><span>固定边界 6200×6200</span></div>
+          <div class="pl-arrow">➜</div>
+          <div class="pl-targets">
+            <div class="pl-node"><b>🔥 永久地狱</b><span>地狱门 · 坐标 ÷8 · 固定范围 775×775</span></div>
+            <div class="pl-node"><b>🌌 永久末地</b><span>末地传送门 · 固定范围 6200×6200</span></div>
+          </div>
+        </div>
+        <p class="pl-desc">可圈地（计入家园名额）、可设家；适合长期据点、刷怪塔、地狱交通、末地城交通与红石生电。</p>
+      </div>
+      <div class="portal-line res">
+        <div class="pl-head"><span class="pl-badge">资源线</span><span class="pl-sub">每月换档 · 会重置</span></div>
+        <div class="pl-flow">
+          <div class="pl-node"><b>⛏️ 资源世界</b><span>主菜单「资源世界」或 /tpr</span></div>
+          <div class="pl-arrow">➜</div>
+          <div class="pl-targets">
+            <div class="pl-node"><b>🔥 资源地狱</b><span>地狱门 · 坐标 ÷8 · 每月换档</span></div>
+            <div class="pl-node"><b>🌌 资源末地</b><span>末地传送门 · 每月换档</span></div>
+          </div>
+        </div>
+        <p class="pl-desc">禁止圈地、资源地狱 / 资源末地禁设家；采集远古残骸、下界合金、末影珍珠、紫颂果，换档后可重新屠龙。</p>
+      </div>
+      <div class="portal-notes">
+        <span>🎒 全服共用同一套背包，去哪个世界东西都在身上</span>
+        <span>↩️ 反向回程：永久地狱门 → 家园世界（坐标 ×8），资源地狱门 → 资源世界</span>
+        <span>⚠️ 资源线每月换档重置，贵重物品记得带回永久线</span>
+      </div>
+    </div>
+
     <div class="grid-3">
       <div class="card world-card reveal">
         <div class="w-ico">🏠</div>
@@ -313,13 +346,33 @@
       </div>
       <div class="card world-card reveal">
         <div class="w-ico">🏡</div>
-        <h3>家园世界 <span class="tag survival">建家圈地</span></h3>
-        <p>主要的生存世界：<b>领地</b>普通最多 30 个、VIP 可达 50 个；<b>设置家</b>普通 10 个、VIP 20 个。名额互不占用，<b>永久存档</b>。</p>
+        <h3>家园世界 <span class="tag perm">永久线</span></h3>
+        <p>建家、圈地的主要生存世界，<span class="cmd">/warp world</span>；<b>永久存档</b>，固定边界 6200×6200；<b>领地</b>普通 30 个 / VIP 50 个，<b>设置家</b>普通 10 个 / VIP 20 个。</p>
+      </div>
+      <div class="card world-card reveal">
+        <div class="w-ico">🔥</div>
+        <h3>永久地狱 <span class="tag perm">永久线</span></h3>
+        <p>从<b>家园世界</b>走进地狱门进入（坐标自动 ÷8），固定范围 <b>775×775</b>；可圈地（计入家园名额）、可设家，适合长期改造、刷怪塔与地狱交通。</p>
+      </div>
+      <div class="card world-card reveal">
+        <div class="w-ico">🌌</div>
+        <h3>永久末地 <span class="tag perm">永久线</span></h3>
+        <p>从<b>家园世界</b>走进末地传送门进入，固定范围 <b>6200×6200</b>；可圈地（计入家园名额）、可设家，屠本世界新龙、长期小黑塔与末地城交通。</p>
       </div>
       <div class="card world-card reveal">
         <div class="w-ico">⛏️</div>
-        <h3>资源世界 <span class="tag survival">公共采集</span></h3>
-        <p><span class="cmd">/tpr</span> 随机传送（100~1500 格，冷却 10 分钟）开荒采集。<b>禁止圈地、禁止野外扎根建房</b>，可设置家；挖到的资源记得及时搬回家园世界。</p>
+        <h3>资源世界 <span class="tag res">资源线</span></h3>
+        <p>主菜单「资源世界」或 <span class="cmd">/tpr</span> 随机传送（100~1500 格，冷却 10 分钟）开荒采集；<b>禁止圈地、禁止野外扎根建房</b>，可设家（换档清空）；<b>每月换档</b>，资源记得及时搬回永久线。</p>
+      </div>
+      <div class="card world-card reveal">
+        <div class="w-ico">🔥</div>
+        <h3>资源地狱 <span class="tag res">资源线</span></h3>
+        <p>从<b>资源世界</b>走进地狱门进入；<b>每月换档重置</b>，禁止圈地、禁止设家；采集远古残骸、下界合金、石英、烈焰棒，适合反复采集。</p>
+      </div>
+      <div class="card world-card reveal">
+        <div class="w-ico">🌌</div>
+        <h3>资源末地 <span class="tag res">资源线</span></h3>
+        <p>从<b>资源世界</b>走进末地传送门进入；<b>每月换档重置</b>，禁止圈地、禁止设家；采集末影珍珠、紫颂果与末地城装备，换档后可重新屠龙。</p>
       </div>
       <div class="card world-card reveal">
         <div class="w-ico">🛍️</div>
@@ -345,11 +398,6 @@
         <div class="w-ico">🧩</div>
         <h3>方块躲猫猫 <span class="tag pvp">小游戏</span></h3>
         <p><span class="cmd">/hs join</span> 进入 mall 地图：躲藏者伪装成方块，寻找者在 8 分钟内找出所有人；开局 60 秒躲藏时间，最少 2 人、最多 10 人。</p>
-      </div>
-      <div class="card world-card reveal">
-        <div class="w-ico">🔥</div>
-        <h3>下界 &amp; 末地 <span class="tag dim">生存维度</span></h3>
-        <p>正常规则的黑暗维度，烈焰棒、末影龙与远古残骸都在老地方等你。<b>禁止圈领地、禁止设置家</b>，仅适合临时探索。</p>
       </div>
       <div class="card world-card reveal" style="display:flex;flex-direction:column;justify-content:center;text-align:center;">
         <div class="w-ico">🗺️</div>

@@ -372,6 +372,51 @@ code, .cmd { font-family: var(--mono); font-size: .92em; }
 .tag.survival { background: var(--green-dim); color: var(--green); border: 1px solid rgba(34, 197, 94, .26); }
 .tag.pvp { background: var(--rose-dim); color: var(--rose); border: 1px solid rgba(244, 63, 94, .24); }
 .tag.dim { background: var(--violet-dim); color: var(--violet); border: 1px solid rgba(139, 92, 246, .24); }
+.tag.perm { background: var(--sky-dim); color: var(--sky); border: 1px solid rgba(14, 165, 233, .28); }
+.tag.res { background: var(--rose-dim); color: var(--rose); border: 1px solid rgba(244, 63, 94, .26); }
+
+/* ---------- 双地狱 · 双末地传送指南 ---------- */
+.portal-guide {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  padding: 22px; margin-bottom: 22px; border-radius: var(--radius);
+  background: var(--card); border: 1px solid var(--line);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 10px 28px rgba(15, 60, 55, .07);
+}
+.portal-line {
+  padding: 18px 20px; border-radius: 14px;
+  border: 1px solid rgba(14, 165, 233, .2);
+  background: linear-gradient(160deg, rgba(224, 242, 254, .55), rgba(255, 255, 255, .68));
+}
+.portal-line.res {
+  border-color: rgba(244, 63, 94, .2);
+  background: linear-gradient(160deg, rgba(255, 241, 242, .62), rgba(255, 255, 255, .68));
+}
+.pl-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.pl-badge {
+  display: inline-flex; align-items: center; padding: 3px 11px; border-radius: 999px;
+  font-size: 12px; font-weight: 700; letter-spacing: .06em;
+  background: var(--sky-dim); color: var(--sky); border: 1px solid rgba(14, 165, 233, .3);
+}
+.portal-line.res .pl-badge { background: var(--rose-dim); color: var(--rose); border-color: rgba(244, 63, 94, .28); }
+.pl-sub { font-size: 12.5px; color: var(--faint); }
+.pl-flow { display: flex; align-items: stretch; gap: 10px; flex-wrap: wrap; }
+.pl-node {
+  flex: 1 1 140px; padding: 10px 12px; border-radius: 11px;
+  background: rgba(255, 255, 255, .88); border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 2px;
+}
+.pl-node b { font-size: 13.5px; color: var(--text); }
+.pl-node span { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.pl-targets { flex: 1.4 1 190px; display: flex; flex-direction: column; gap: 8px; }
+.pl-targets .pl-node { flex: none; }
+.pl-arrow { display: flex; align-items: center; color: var(--accent); font-weight: 700; font-size: 15px; }
+.pl-desc { margin-top: 12px; font-size: 13px; color: var(--muted); line-height: 1.7; }
+.portal-notes { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 10px; padding-top: 4px; }
+.portal-notes span {
+  font-size: 12.5px; color: var(--muted); padding: 6px 12px; border-radius: 999px;
+  background: rgba(13, 148, 136, .05); border: 1px solid var(--line);
+}
 
 /* ---------- 连接教程 ---------- */
 .connect-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
@@ -645,6 +690,7 @@ footer {
   .mobile-menu a { display: block; padding: 11px 6px; color: var(--muted); font-size: 15px; border-bottom: 1px solid rgba(15, 118, 110, .08); }
   .mobile-menu a:last-child { border-bottom: none; }
   .about-grid, .connect-grid { grid-template-columns: 1fr; }
+  .portal-guide { grid-template-columns: 1fr; padding: 16px; }
   .about-stats { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
   .grid-3 { grid-template-columns: 1fr 1fr; }
   .docs-layout { grid-template-columns: 1fr; }
@@ -727,6 +773,10 @@ footer {
   .toc { padding: 12px; }
   .rule-card { padding: 18px 16px; }
   .hero .actions .btn { width: 100%; max-width: 300px; }
+  .pl-flow { flex-direction: column; }
+  .pl-flow > .pl-node { flex: none; }
+  .pl-arrow { display: none; }
+  .pl-targets { flex: none; }
   .punish .p-row { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
 @media (hover: none) {
