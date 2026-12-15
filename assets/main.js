@@ -22,9 +22,9 @@ function toast(msg) {
     t.id = "toast";
     t.style.cssText =
       "position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(16px);" +
-      "z-index:200;padding:10px 22px;border-radius:999px;font-size:14px;font-weight:600;" +
-      "background:rgba(7,12,26,.94);border:1px solid rgba(103,232,249,.4);color:#67e8f9;" +
-      "backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.4);opacity:0;" +
+      "z-index:200;padding:10px 22px;border-radius:12px;font-size:14px;font-weight:600;" +
+      "background:rgba(255,255,255,.96);border:1px solid rgba(13,148,136,.35);color:#0f766e;" +
+      "backdrop-filter:blur(10px);box-shadow:0 10px 28px rgba(15,60,55,.16);opacity:0;" +
       "transition:all .3s ease;pointer-events:none;";
     document.body.appendChild(t);
   }
@@ -93,9 +93,9 @@ function initFireflies() {
   if (!box || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const n = window.innerWidth < 700 ? 9 : 18;
   const palette = [
-    "radial-gradient(circle, rgba(103, 232, 249, .95), rgba(103, 232, 249, 0) 70%)",
-    "radial-gradient(circle, rgba(167, 139, 250, .92), rgba(167, 139, 250, 0) 70%)",
-    "radial-gradient(circle, rgba(255, 255, 255, .9), rgba(255, 255, 255, 0) 70%)",
+    "radial-gradient(circle, rgba(13, 148, 136, .6), rgba(13, 148, 136, 0) 70%)",
+    "radial-gradient(circle, rgba(14, 165, 233, .55), rgba(14, 165, 233, 0) 70%)",
+    "radial-gradient(circle, rgba(245, 158, 11, .55), rgba(245, 158, 11, 0) 70%)",
   ];
   for (let i = 0; i < n; i++) {
     const s = document.createElement("span");
