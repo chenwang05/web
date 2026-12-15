@@ -19,7 +19,7 @@
 ├── assets/
 │   ├── style.css     全站样式（晴空森屿浅色主题）
 │   └── main.js       全站脚本
-├── tb.png            站点 Logo / 图标（森屿 · 松树小岛徽章，512×512）
+├── tb.png            站点 Logo / 图标（森屿 · Minecraft 像素字徽章，512×512）
 └── gongan.png        公安备案图标（沿用原图）
 ```
 
